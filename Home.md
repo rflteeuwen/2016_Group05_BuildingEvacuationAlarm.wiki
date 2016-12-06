@@ -4,12 +4,12 @@ This Wiki describes the Building Evacuation Alarm QGIS plugin, aiming at assisti
 
 **The contents of this Wiki are:**
 
-1. general information
+1. General information
 
-2. input and output
+2. Input and output
 
-2. use case
+2. Use case
 
-3. data diagram
+3. Data diagram
 
-4. user interface
+4. User interface
