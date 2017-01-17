@@ -1,8 +1,6 @@
-
-
 Welcome to the 2016_Group05_BuildingEvacuationAlarm wiki!
 
-![]( 2016_Group05_BuildingEvacuationAlarm/LOGO.png )
+![google](www.google.com)
 
 This Wiki describes the Building Evacuation Alarm QGIS plugin, aiming at assisting police forces to decide on evacuation of buildings in the area in neighbourhood of a fire affected by its smoke.
 
