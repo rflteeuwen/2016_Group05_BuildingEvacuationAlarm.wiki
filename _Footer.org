@@ -1,3 +1,1 @@
-EvacuationAlarm QGIS plugin
-
-By Barbara Cemellini, Noortje Vaissier and Roos Teeuwen
+*EvacuationAlarm QGIS plugin* by Barbara Cemellini, Noortje Vaissier and Roos Teeuwen
