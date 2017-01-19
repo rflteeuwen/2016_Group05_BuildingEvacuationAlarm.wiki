@@ -1,1 +1,0 @@
-![](https://github.com/rflteeuwen/2016_Group05_BuildingEvacuationAlarm/blob/master/LOGO.png)
