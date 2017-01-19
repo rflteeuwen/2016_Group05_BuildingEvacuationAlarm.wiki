@@ -11,9 +11,9 @@ This Wiki describes the EvacuationAlarm QGIS plugin, aiming at assisting police 
 
 2. General information
 
-3. Input and output
+3. Use case
 
-4. Use case
+4. Input and output
 
 5. Data diagram
 
