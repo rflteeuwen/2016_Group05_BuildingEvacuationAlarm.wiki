@@ -1,1 +1,1 @@
-EvacuationAlarm QGIS plugin https://github.com/rflteeuwen/2016_Group05_BuildingEvacuationAlarm/blob/master/Images%20for%20the%20wiki/LOGO.png
+EvacuationAlarm QGIS plugin ![](https://github.com/rflteeuwen/2016_Group05_BuildingEvacuationAlarm/blob/master/Images%20for%20the%20wiki/LOGO.png)
