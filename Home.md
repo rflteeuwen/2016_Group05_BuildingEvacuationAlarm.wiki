@@ -7,7 +7,7 @@ This Wiki describes the EvacuationAlarm QGIS plugin, aiming at assisting police 
 **The contents of this Wiki are:**
 
 
-1. Quick start guide
+[1. Quick start guide](https://github.com/rflteeuwen/2016_Group05_BuildingEvacuationAlarm/wiki/1.-Quick-Start-Guide)
 
 2. General information
 
