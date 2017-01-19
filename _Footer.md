@@ -1,1 +1,1 @@
-EvacuationAlarm QGIS Plugin
+![](2016_Group05_BuildingEvacuationAlarm/LOGO.png)
